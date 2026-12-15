@@ -4,7 +4,7 @@ Platforms for agentic engineering. Work moves overnight while you are away from 
 
 [See the platforms at bifrost5.com](https://bifrost5.com/?utm_source=github&utm_medium=org-profile&utm_campaign=org)
 
-<a href="https://bifrost5.com/?utm_source=github&utm_medium=org-profile&utm_campaign=org"><img src="images/banner.png" alt="Bifrost5: work moves around the clock while you are away from your desk" width="800"></a>
+<a href="https://bifrost5.com/?utm_source=github&utm_medium=org-profile&utm_campaign=org"><img src="https://raw.githubusercontent.com/bifrost5/.github/main/profile/images/banner.png" alt="Bifrost5: work moves around the clock while you are away from your desk" width="800"></a>
 
 ## Foundry
 
